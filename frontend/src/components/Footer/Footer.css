@@ -1,0 +1,10 @@
+.app-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  padding: 28px 20px 40px;
+  font-size: 0.75rem;
+  color: var(--text-tertiary);
+}
+.footer-sep { opacity: 0.5; }

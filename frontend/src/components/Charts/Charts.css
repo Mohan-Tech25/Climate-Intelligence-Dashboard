@@ -1,0 +1,14 @@
+.chart-card {
+  padding: 20px;
+  animation: fadeUp 0.4s var(--ease-out) both;
+}
+
+.chart-card-header { margin-bottom: 12px; }
+.chart-card-header h3 { font-size: 0.95rem; font-weight: 600; }
+.chart-card-header p { font-size: 0.75rem; color: var(--text-tertiary); margin-top: 2px; }
+
+.charts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 16px;
+}

@@ -1,0 +1,84 @@
+/*
+  theme.css
+  ---------
+  Design language: "Atmospheric Telemetry" — a night-sky instrument panel,
+  not a generic dark-mode SaaS template. Each climate metric gets its own
+  signature hue (temperature=amber, humidity=sky, wind=teal, CO2=violet)
+  so a glance at any chart's color tells you what it measures before you
+  read a label. Numbers are set in a monospace face to read like live
+  telemetry; headings use a geometric display face for contrast.
+*/
+
+:root {
+  /* ---- Surfaces (dark) ---- */
+  --bg-base: #090c14;
+  --bg-elevated: #10152447;
+  --bg-card: #10152499;
+  --bg-card-solid: #131829;
+  --bg-hover: #1a2036;
+  --border-subtle: rgba(255, 255, 255, 0.07);
+  --border-strong: rgba(255, 255, 255, 0.14);
+
+  /* ---- Text ---- */
+  --text-primary: #e9edf7;
+  --text-secondary: #94a0bd;
+  --text-tertiary: #5c6580;
+
+  /* ---- Signature aurora accent (brand) ---- */
+  --aurora-start: #2dd4bf;
+  --aurora-mid: #38bdf8;
+  --aurora-end: #a78bfa;
+  --aurora-gradient: linear-gradient(120deg, var(--aurora-start), var(--aurora-mid) 55%, var(--aurora-end));
+
+  /* ---- Metric-specific hues ---- */
+  --c-temp: #fb923c;
+  --c-temp-soft: rgba(251, 146, 60, 0.14);
+  --c-humidity: #38bdf8;
+  --c-humidity-soft: rgba(56, 189, 248, 0.14);
+  --c-wind: #2dd4bf;
+  --c-wind-soft: rgba(45, 212, 191, 0.14);
+  --c-co2: #a78bfa;
+  --c-co2-soft: rgba(167, 139, 250, 0.14);
+  --c-precip: #60a5fa;
+  --c-precip-soft: rgba(96, 165, 250, 0.14);
+
+  /* ---- Status ---- */
+  --status-info: #38bdf8;
+  --status-success: #34d399;
+  --status-warning: #fbbf24;
+  --status-critical: #f87171;
+
+  /* ---- Typography ---- */
+  --font-display: 'Space Grotesk', 'Segoe UI', sans-serif;
+  --font-body: 'Inter', 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', 'SFMono-Regular', Menlo, monospace;
+
+  /* ---- Radii / shadow / motion ---- */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --shadow-card: 0 1px 2px rgba(0,0,0,0.4), 0 12px 32px -12px rgba(0,0,0,0.55);
+  --shadow-glow: 0 0 40px -8px rgba(56, 189, 248, 0.25);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+
+  --sidebar-width: 240px;
+  --navbar-height: 64px;
+}
+
+/* ---- Light theme overrides ---- */
+[data-theme='light'] {
+  --bg-base: #f4f6fb;
+  --bg-elevated: #ffffffcc;
+  --bg-card: #ffffffdd;
+  --bg-card-solid: #ffffff;
+  --bg-hover: #eef1f8;
+  --border-subtle: rgba(15, 23, 42, 0.08);
+  --border-strong: rgba(15, 23, 42, 0.16);
+
+  --text-primary: #12172a;
+  --text-secondary: #4b5468;
+  --text-tertiary: #8891a8;
+
+  --shadow-card: 0 1px 2px rgba(15,23,42,0.06), 0 12px 28px -14px rgba(15,23,42,0.18);
+  --shadow-glow: 0 0 40px -12px rgba(56, 189, 248, 0.2);
+}

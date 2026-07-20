@@ -1,0 +1,62 @@
+.insights-panel {
+  padding: 20px;
+  animation: fadeUp 0.4s var(--ease-out) both;
+}
+
+.insights-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 14px;
+  color: var(--aurora-mid);
+}
+.insights-header h3 { font-size: 0.95rem; color: var(--text-primary); }
+.insights-count {
+  margin-left: auto;
+  font-size: 0.72rem;
+  color: var(--text-tertiary);
+  background: var(--bg-hover);
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+
+.insights-list { display: flex; flex-direction: column; gap: 10px; }
+
+.insight-item {
+  display: flex;
+  gap: 12px;
+  padding: 12px;
+  border-radius: var(--radius-sm);
+  background: var(--bg-hover);
+  border: 1px solid var(--border-subtle);
+}
+
+.insight-sev-bar {
+  width: 3px;
+  border-radius: 999px;
+  background: var(--sev-color);
+  flex-shrink: 0;
+}
+
+.insight-content { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.insight-top-row { display: flex; align-items: center; gap: 8px; }
+.insight-city { font-weight: 600; font-size: 0.85rem; }
+.insight-badge {
+  font-size: 0.65rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  padding: 1px 7px;
+  border: 1px solid;
+  border-radius: 999px;
+}
+.insight-message { font-size: 0.82rem; color: var(--text-secondary); line-height: 1.4; }
+.insight-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 0.72rem;
+  color: var(--text-tertiary);
+  margin-top: 2px;
+}
+.insight-meta span { display: flex; align-items: center; gap: 4px; }
